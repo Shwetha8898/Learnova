@@ -1,38 +1,169 @@
-# Learnova
 
-Learnova is an innovative e-learning platform designed to revolutionize the way students and professors engage with educational content.
+# Learnova – E-Learning and Student Management System
 
-## Features
+**Learn. Connect. Grow.**
 
-### Interactive Courses
-StudySphere offers a wide range of interactive courses covering various subjects and disciplines. These courses are designed to engage students through multimedia content, quizzes, and assignments, providing a comprehensive learning experience.
+Learnova is an integrated e-learning and student management system designed to provide a centralized digital platform for students, professors, and administrators. It aims to simplify academic activities by bringing course management, learning resources, assessments, and student administration together in one place.
 
-### Live Classes
-Join live classes conducted by experienced professors in real-time. Interact with instructors and fellow students, ask questions, and participate in discussions to deepen your understanding of the subject matter.
+## About the Project
 
-### Embedded Videos
-Access a library of educational videos seamlessly integrated into the platform. These videos cover key concepts, practical demonstrations, and supplementary materials to enhance your learning journey.
+Learnova provides a common platform where students can access learning materials and courses, professors can manage academic content, and administrators can oversee platform activities.
 
-### Real-time Chat and Video Chat
-Engage with professors and peers through real-time chat and video chat functionalities. Collaborate on projects, seek clarification on course material, or simply connect with others in the StudySphere community.
+The system aims to make the learning process more accessible, organized, and efficient through a user-friendly interface.
 
+## User Roles
 
-### Real-time Chat and Video Chat
-1. Navigate to the chat-and-video-chat directory: cd chat-and-video-chat
-2. Install dependencies: npm install
-3. Start the development server: npm start
+### 1. Students
 
-## Technologies Used
+- Register and log in to the platform.
+- Access available courses and learning materials.
+- Retrieve academic resources.
+- Participate in assessments.
+- View relevant academic information.
 
-Learnova is built using the following technologies:
+### 2. Professors
 
-- *HTML*: Used for structuring the user interface.
-- *CSS*: Utilized for styling the user interface components.
-- *JavaScript*: Employed for implementing dynamic functionality and interactions.
-- *React (Frontend)*: Used for implementing the frontend interface components, including chat and video chat functionalities.
-- *Node.js (Backend)*: Powering the backend server and handling server-side operations.
-- *MariaDB (Database)*: Storing and managing data related to courses, users, and interactions.
-- *Socket.io (Real-time communication)*: Enabling real-time chat and video chat functionalities for seamless communication.
-- *Firebase Authentication (User authentication)*: Providing secure authentication mechanisms for user login and registration.
-- *WebRTC*: Utilized for real-time communication in the video chat feature.
+- Manage course-related information.
+- Upload and manage learning resources.
+- Manage student-related academic activities.
+- Create and manage assessments.
 
+### 3. Administrators
+
+- Manage student and professor information.
+- Manage courses and platform activities.
+- Oversee the overall system.
+
+## Key Features
+
+- User registration and authentication.
+- Email-based OTP verification.
+- Course management.
+- Student information management.
+- Professor management.
+- Assessment management.
+- Centralized academic information.
+- Database integration.
+
+## Technology Stack
+
+| Category          | Technologies                 |
+| ----------------- | ---------------------------- |
+| Frontend          | HTML, CSS, JavaScript, React |
+| Backend           | Node.js, Express.js          |
+| Database          | MySQL / MariaDB              |
+| Authentication    | Express Session, bcrypt      |
+| Email Service     | Nodemailer                   |
+| Development Tools | Visual Studio Code, Git, GitHub |
+
+## Project Structure
+
+```text
+Learnova/
+│
+├── server.js
+├── open-browser.js
+├── package.json
+├── package-lock.json
+├── .gitignore
+├── README.md
+│
+├── HTML Pages/
+│   ├── index.html
+│   ├── page-login.html
+│   ├── page-register.html
+│   └── otp.html
+│
+├── CSS/
+├── JavaScript/
+├── Images/
+│
+└── Chat Application/
+    ├── React frontend
+    └── package.json
+```
+
+## Installation and Setup
+
+### Prerequisites
+
+Make sure the following software is installed:
+
+- Node.js
+- npm
+- MySQL or MariaDB
+- Visual Studio Code
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Learnova.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Learnova
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root and configure the required database and email credentials.
+
+```env
+DB_HOST=127.0.0.1
+DB_USER=your_database_username
+DB_PASSWORD=your_database_password
+DB_NAME=details
+DB_PORT=3305
+
+EMAIL_USER=your_email_address
+EMAIL_PASS=your_email_app_password
+```
+
+**Note:** Keep your `.env` file private. Do not upload it to GitHub.
+
+### 5. Configure the Database
+
+- Start the MySQL or MariaDB server.
+- Create a database named `details`.
+- Create the required tables.
+- Configure the database connection in the application.
+
+### 6. Run the Application
+
+```bash
+npm start
+```
+
+The application runs locally at:
+
+- Main Application: http://localhost:8081
+- Chat Application: http://localhost:8080
+
+## Future Enhancements
+
+- Online attendance management.
+- Student performance tracking.
+- Course progress monitoring.
+- Notifications and announcements.
+- Advanced reporting and analytics.
+- Improved dashboards for students, professors, and administrators.
+
+## Project Objective
+
+The main objective of Learnova is to develop a unified digital learning environment that simplifies academic management and improves interaction among students, professors, and administrators.
+
+## Author
+
+Developed as an academic project.
+
+## License
+
+This project is intended for educational and learning purposes.
